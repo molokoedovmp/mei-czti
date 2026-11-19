@@ -8,3 +8,6 @@ lab-1/res_model_base/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+# Isolated, verified CPU environment for lab 2
+lab-2/.venv/

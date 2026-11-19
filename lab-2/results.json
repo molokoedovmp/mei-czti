@@ -1,0 +1,173 @@
+{
+  "created": "2026-11-19",
+  "texts": 219,
+  "max_bertscore_tokens": 233,
+  "sources": {
+    "synthetic": 120,
+    "factru": 94,
+    "negative": 5
+  },
+  "factru_test_ids": [
+    "3700",
+    "3981",
+    "3757",
+    "3591",
+    "336",
+    "326",
+    "191",
+    "129",
+    "131",
+    "504",
+    "3746",
+    "189",
+    "3687",
+    "3927",
+    "3980",
+    "3790",
+    "215",
+    "3806",
+    "261",
+    "333",
+    "346",
+    "367",
+    "3808",
+    "127",
+    "247",
+    "3769"
+  ],
+  "checks_passed": 319,
+  "recognition": {
+    "BANK_CARD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "CADASTRAL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "INN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "MARRIAGE_CERT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "NAME": {
+      "precision": 0.9805825242718447,
+      "recall": 0.9805825242718447,
+      "f1-score": 0.9805825242718447,
+      "support": 206
+    },
+    "PASSPORT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "PHONE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "SNILS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "SURNAME": {
+      "precision": 0.9135338345864662,
+      "recall": 0.972,
+      "f1-score": 0.9418604651162791,
+      "support": 250
+    },
+    "URL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120
+    },
+    "micro avg": {
+      "precision": 0.9811452513966481,
+      "recall": 0.992231638418079,
+      "f1-score": 0.9866573033707865,
+      "support": 1416
+    },
+    "macro avg": {
+      "precision": 0.989411635885831,
+      "recall": 0.9952582524271845,
+      "f1-score": 0.9922442989388124,
+      "support": 1416
+    },
+    "weighted avg": {
+      "precision": 0.9819092222080626,
+      "recall": 0.992231638418079,
+      "f1-score": 0.9869103928524503,
+      "support": 1416
+    }
+  },
+  "bertscore": {
+    "synonym": {
+      "precision": 0.9238563179969788,
+      "recall": 0.920815110206604,
+      "f1": 0.9223097562789917,
+      "min_f1": 0.850724995136261,
+      "max_f1": 1.0000001192092896
+    },
+    "mask": {
+      "precision": 0.6155330538749695,
+      "recall": 0.6587637066841125,
+      "f1": 0.6356747150421143,
+      "min_f1": 0.3958698511123657,
+      "max_f1": 1.0000001192092896
+    }
+  },
+  "bertscore_config": {
+    "model": "DeepPavlov/rubert-base-cased",
+    "num_layers": 12,
+    "idf": false,
+    "baseline": false,
+    "hash": "DeepPavlov/rubert-base-cased_L12_no-idf_version=0.3.12(hug_trans=5.20.2)"
+  },
+  "examples": [
+    {
+      "original": "Саша пришёл на встречу.",
+      "anonymized": "Дмитрий пришёл на встречу."
+    },
+    {
+      "original": "Саша пришла на встречу.",
+      "anonymized": "Елена пришла на встречу."
+    },
+    {
+      "original": "Женя подписала договор.",
+      "anonymized": "Наталья подписала договор."
+    },
+    {
+      "original": "Иванову",
+      "anonymized": "Петрову"
+    },
+    {
+      "original": "Ивановым-Петровым",
+      "anonymized": "Петровым-Соколовым"
+    }
+  ],
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "transformers": "5.20.2",
+    "pymorphy3": "2.0.6",
+    "bert-score": "0.3.13",
+    "seqeval": "1.2.2",
+    "Faker": "40.43.0"
+  },
+  "model_sha256": "fc02175b53796d0898eb22f6bac86089b1c76926933f7d42c1e6aaa7b62fb933"
+}
